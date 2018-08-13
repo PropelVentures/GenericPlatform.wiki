@@ -3,7 +3,9 @@
 The Generic Platform (GP) - or** Generic Platform Engine (GPE)** is a robust web platform. It is almost 100% configurable,  via data inside tables - Data Driven. This means that the behavior and GUI can dramatically be altered, configured and ported without changing any code.
 
 ## First - What does the GPE do?
-Most web services have at least 80% of their functionality in common:
+Most web services have at least 80-90% of their functionality in common:
+And the Generic Platform Engine provides this functionality:
+
 * User management: profiles, login, preferences etc
 * User "creation" of something: a product, uploading/creating content, or a service.
 * The ability for users to offer these creations to other users:
@@ -17,13 +19,6 @@ In addition, most web apps really consist of just a few **repeatable "widgets"**
 * Lists  (whether they are "linear" or in the popular "card" format.
 * record editing
 * UI for Navigation
-
-And also - fundamental functionality
-* Managing logins, security, privileges
-* Managing "transactions" 
-* Managing Notifications and Alerts
-* Search, Discover.
-* Sharing and other social media connections
 
 ## The Generic Platform Engine (GPE) ...
 Is a reusable software code base (platform) that performs the above functionality, and allows the "owner" to create and customize a very unique new application solely by modifying data (not code) - inside tables.
