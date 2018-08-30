@@ -1,6 +1,6 @@
 # Welcome to the Generic Platform (GP) wiki!
 
-The Generic Platform (GP) - or** Generic Platform Engine (GPE)** is a robust web platform. 
+The Generic Platform (GP) - or** **Generic Platform Engine (GPE)** **is a robust web platform. 
 
 Data Driven: It is almost 100% configurable,via data inside tables.
 This means that the behavior and GUI can dramatically be altered, configured and ported without changing any code.
