@@ -1,17 +1,17 @@
 ## For Developers / Coders
 
-### Overall Work Style::   VERY IMPORTANT!
+## Overall Work Style: Very Important!
 
-#### 1. Communicate Often
+### 1. Communicate Often
 * Reply to messages in a timely manner (especially on Slack).
-* thing is worse than not responding to messages promptly.
+    * nothing is worse than not responding to messages promptly.
 * Even if you are busy with something else, at least reply to my message.
 * Don’t disappear
 	* (and then later tell me you had an emergency or tech disaster) - even with a tech disaster you can email me or slack message from someone's browser to tell me there's a problem,
 	* Disappearing, or “going silent” is the surest way to have me immediately end the contract and leave bad feedback.
 	* So please understand this priority before we start.
 
-2.  Working
+### 2.  Working
 If have any difficulties
 ...  (or if a task is taking you more than 1-2 hours - Send me a Message right away.  It is very likely I can help.
 at the very least, if you communicate the problems, I can clarify or shift the priorities - or let you know that I am OK with alternative approaches.
@@ -26,11 +26,9 @@ If you are having trouble with certain tasks then either
 A.  you are not approaching it correctly - and I can help
 B.  I may have underestimated the level op difficulty or was unaware of a critical issue - if you communicate with me, I can help and adjust
 
-3 - Deadlines matter
-	* 
-Because I have other projects depending on the work in your Milestone.
-	* 
-Meeting a deadline is not merely uploading your code. The code must work as expected.
+### 3 - Deadlines matter
+	* Because I have other projects depending on the work in your Milestone.
+	* Meeting a deadline is not merely uploading your code. The code must work as expected.
 	* 
 if you need me to test the work, or to provide information - then this must be done in advance of the deadline.
 
