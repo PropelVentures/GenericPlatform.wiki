@@ -34,14 +34,14 @@ Find existing solutions before attempting to code.
 ### 4. Delays.
 * If you need to spend time on another project, or on something else (personal, school etc) and if you cannot work on my project: then LET ME KNOW in advance.
 * This way I am not waiting, or thinking that you have abandoned the project.
-* Just communicate.
+* personal emergencies, family:
+   * you'd be surprised how often I get this as an excuse ... after the project is late ...
+       * if you have an emergency, let me know as soon as it happens ... and we can make an adjustment.
+        * if you let me know only after several days of silence, then this is the same as disappearing (see above)
 
-- personal emergencies, family ...
-you'd be surprised how often I get this as an excuse ... after the project is late ...
-if you have an emergency, let me know as soon as it happens ... and we can make an adjustment.
-if you let me know only after several days of silence, then 
+### Just communicate.
 
-6. In return -
+### 5. In return -
 * I promise to provide you with as much information and clarity as to what I want and on my expectations.
 * I will test and promptly give you feedback on your work -- so you know when I am happy or not - quickly.
 * I will process timesheets/payments as soon as I receive them, so you don't have to wait.
