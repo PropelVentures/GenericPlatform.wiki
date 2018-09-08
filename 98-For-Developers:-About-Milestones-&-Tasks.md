@@ -1,4 +1,4 @@
-### 2 - Milestones, Tasks, Scoping
+### Milestones, Tasks, Scoping
 
 
 * Each Milestone consist of a series of specific tasks.
