@@ -1,20 +1,20 @@
 ## For Developers / Coders
 
-## Overall Work Style: Very Important!
+## Overall Work Style: Very Important.
 
 ### 1. Communicate Often
-* Reply to messages in a timely manner (especially on Slack).
+* Reply to messages in a timely manner (especially via Slack).
     * nothing is worse than not responding to messages promptly.
 * Even if you are busy with something else, at least reply to my message.
-* Don’t disappear
-	* (and then later tell me you had an emergency or tech disaster) - even with a tech disaster you can email me or slack message from someone's browser to tell me there's a problem,
-	* Disappearing, or “going silent” is the surest way to have me immediately end the contract and leave bad feedback.
+* Don’t disappear:
+	* ... and then later tell me you had an emergency or tech disaster. Even with a tech disaster you can email me or send a slack message from someone's browser to tell me that there's a problem.
+	* Disappearing, or “going silent” is the surest way to have me immediately end the contract, and leave bad feedback.
 	* So please understand this priority before we start.
 
 ### 2.  Working
 If have any difficulties
-...  (or if a task is taking you more than 1-2 hours - Send me a Message right away.  It is very likely I can help.
-at the very least, if you communicate the problems, I can clarify or shift the priorities - or let you know that I am OK with alternative approaches.
+...  or if a task is taking you more than 1-2 hours - *Send me a message right away*.  It is very likely that I can help.
+At the very least, if you communicate the problems, I can clarify or shift the priorities - or let you know that I am OK with alternative approaches.
 * I just don't want someone spending 5 hours trying to solve a problem that might be resolved if they emailed me after 1/2 hour.
 I don’t want you to “figure it out on your own”... Especially in the first milestones.
 Collaborating with me (or communicating as you are working) is the best way to avoid working too hard, and avoid other problems.
