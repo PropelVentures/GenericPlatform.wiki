@@ -1,9 +1,9 @@
 ### Milestones, Tasks, Scoping
 
 
-* Each Milestone consist of a series of specific tasks.
+* Each Milestone consist of a series of specific coding tasks, usually 6-7 tasks per milestone.
 * Most tasks are very specific fixes or minor feature enhancements. 
-* Usually 1 task per milestone is a little complex or brand new coding.
+* Usually 1 or 2 tasks per milestone is a little complex or brand new coding.
 
 * Each Milestone is scoped out so that it is FIXED LENGTH time-frame, with a FIXED PRICE. 
 
