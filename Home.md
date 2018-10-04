@@ -11,11 +11,11 @@ And the Generic Platform Engine provides this functionality:
 
 * User management: profiles, login, preferences etc
 * User "creation" of something: a product, uploading/creating content, or a service.
-* The ability for users to offer these creations to other users:
+* The ability for users to offer these creations (products, services) to other users:
    * for free (view, download, copy)
    * to sell
    * to rent, subscribe
-* The ability for other users to search, discover the above "creations"
+* The ability for other users to search, discover the above "creations" (products, services)
 * The ability for users to communicate with each other - or communicate about the 'creations' (reviews, ratings, comments, sharing)
 
 In addition, most web apps really consist of just a few **repeatable "widgets"**
