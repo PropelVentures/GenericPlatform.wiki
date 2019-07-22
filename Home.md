@@ -20,8 +20,8 @@ And the Generic Platform Engine provides this functionality:
 
 In addition, most web apps really consist of just a few **repeatable "widgets"**
 * Lists  (whether they are "linear" or in the popular "card" format.
-* record editing
-* UI for Navigation
+* Forms (editing records and fields)
+* Menu Navigation/UI
 
 ## The Generic Platform Engine (GPE) ...
 Is a reusable software code base (platform) that performs the above functionality, and allows the "owner" to create and customize a very unique new application solely by modifying data (not code) - inside tables.
