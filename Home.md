@@ -9,9 +9,11 @@ This means that the behavior and GUI can dramatically be altered, configured and
 Most web services have at least 80-90% of their functionality in common:
 And the Generic Platform Engine provides this functionality:
 
-* User management: profiles, login, preferences etc
-* User "creation" of something: a product, uploading/creating content, or a service.
-* The ability for users to offer these creations (products, services) to other users:
+* User management
+- profiles, login, preferences etc
+* User "creation" of something: 
+- a product, content, or a service.
+* The ability for users to offer these "creations" (products, services) to other users:
    * for free (view, download, copy)
    * to sell
    * to rent, subscribe
