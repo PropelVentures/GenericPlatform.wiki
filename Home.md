@@ -10,9 +10,9 @@ Most web services have at least 80-90% of their functionality in common:
 And the Generic Platform Engine provides this functionality:
 
 * User management
-- profiles, login, preferences etc
+  * profiles, login, preferences etc
 * User "creation" of something: 
-- a product, content, or a service.
+  * a product, content, or a service.
 * The ability for users to offer these "creations" (products, services) to other users:
    * for free (view, download, copy)
    * to sell
